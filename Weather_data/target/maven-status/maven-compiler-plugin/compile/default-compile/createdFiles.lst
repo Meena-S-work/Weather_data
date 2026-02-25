@@ -1,0 +1,6 @@
+com\weather\config\SwaggerConfig.class
+com\weather\repository\WeatherDataRepository.class
+com\weather\service\CSVProcessorService.class
+com\weather\Weather_dataApplication.class
+com\weather\controller\WeatherController.class
+com\weather\service\CSVProcessorService$ProcessingResult.class
